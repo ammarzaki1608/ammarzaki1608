@@ -4,8 +4,9 @@ Data scientist and analytics engineer in Penang, Malaysia. I build forecasting a
 
 ## Projects
 
-**[Real Ringgit](https://github.com/ammarzaki1608/real-ringgit)** · [live app](https://inflation-app-lxxpkjdxja-as.a.run.app) · [case study](https://github.com/ammarzaki1608/real-ringgit/blob/main/docs/case-study.md)
-Forecasts Malaysian CPI for 16 states and 13 spending categories, and turns it into a personal inflation rate. Runs monthly on GCP: Cloud Run, dbt and data tests in BigQuery, Terraform. My first model's 97% accuracy turned out to be leakage. The rebuilt model beats a "no change" baseline by about 6% at 6–12 months.
+**[Real Ringgit](https://github.com/ammarzaki1608/real-ringgit)**  ·  [live app](https://inflation-app-lxxpkjdxja-as.a.run.app)  ·  [case study](https://github.com/ammarzaki1608/real-ringgit/blob/main/docs/case-study.md)
+
+Forecasts Malaysian CPI for 16 states and 13 spending categories, and turns it into a personal cost-of-living. Runs monthly on GCP: Cloud Run, dbt and data tests in BigQuery, Terraform. My first model's 97% accuracy turned out to be leakage. The rebuilt model beats a "no change" baseline by about 6% at 6–12 months.
 
 **[SECOM Yield Intelligence](https://github.com/ammarzaki1608/secom-yield-intelligence)** (in progress)
 Semiconductor yield analytics on the SECOM dataset, run as a DMAIC investigation: time-ordered split, leakage-safe cleaning and SPC control charts so far. Next: process capability, then a failure-prediction model.
